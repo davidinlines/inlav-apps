@@ -56,10 +56,7 @@ notice and a link to the project are given here.
 ## QRCoder — in Render Monitor
 - MIT License, Copyright (c) Raffael Herrmann — https://github.com/codebude/QRCoder
 
-## Anthropic C# SDK — in PipeFlow
-- MIT License, Copyright (c) Anthropic — https://github.com/anthropics/anthropic-sdk-csharp
-
-## Microsoft WebView2 SDK — in Orbit, PipeFlow and Render Monitor
+## Microsoft WebView2 SDK — in Orbit and Render Monitor
 - Microsoft WebView2 SDK, redistributable under the Microsoft Software License Terms —
   https://www.nuget.org/packages/Microsoft.Web.WebView2 . The WebView2 Runtime itself is part
   of Windows 10/11 and is not included.

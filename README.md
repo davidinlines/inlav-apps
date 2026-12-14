@@ -2,7 +2,7 @@
 
 A suite of small desktop apps for everyday CGI work, built by David Inlines (https://inlav.net) with Claude.
 
-**Muse · Reel · Image Converter · Lasso · PipeFlow · Orbit · Play · Render Monitor · Vault**
+**Muse · Reel · Image Converter · Lasso · Orbit · Play · Render Monitor · Vault**
 
 Downloads are in [Releases](https://github.com/davidinlines/inlav-apps/releases/latest): each app on its own, or all of them in one ZIP.
 More info: https://inlav.net/own-apps/

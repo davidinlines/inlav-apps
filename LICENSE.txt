@@ -2,7 +2,7 @@ Inlav Apps — Freeware licence for personal use
 Copyright (c) 2025-2026 David Martín Guzmán (David Inlines) — https://inlav.net
 All rights reserved, except as granted below.
 
-Applies to: Muse, Reel, Image Converter, Lasso, PipeFlow, Orbit, Play, Render Monitor
+Applies to: Muse, Reel, Image Converter, Lasso, Orbit, Play, Render Monitor
 and Vault ("the Apps"), in the form of the executable files published by the author.
 
 1. Free personal use. You may download, install and use the Apps free of charge, for
@@ -34,8 +34,7 @@ and Vault ("the Apps"), in the form of the executable files published by the aut
    misconduct or gross negligence).
 
 7. Your data. The Apps run on your computer and do not send any data to the author. Some
-   features connect to services only when you set them up yourself: PipeFlow's AI features
-   (Anthropic API, with your own key), Render Monitor's phone notifications (ntfy) and local
+   features connect to services only when you set them up yourself: Render Monitor's phone notifications (ntfy) and local
    web view, and Vault's cloud backups (rclone, with your own accounts). Those services
    have their own terms and privacy policies.
 
