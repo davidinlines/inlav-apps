@@ -2,8 +2,8 @@ Inlav Apps — Freeware licence for personal use
 Copyright (c) 2025-2026 David Martín Guzmán (David Inlines) — https://inlav.net
 All rights reserved, except as granted below.
 
-Applies to: Muse, Reel, Image Converter, Lasso, Orbit, Play, Render Monitor
-and Vault ("the Apps"), in the form of the executable files published by the author.
+Applies to: Inlav Board, Inlav Record, Inlav Convert, Inlav Snap, Inlav View, Inlav Player, Inlav Monitor
+and Inlav Backup ("the Apps"), in the form of the executable files published by the author.
 
 1. Free personal use. You may download, install and use the Apps free of charge, for
    personal, non-commercial purposes only (for example your own learning, hobby projects
@@ -26,7 +26,7 @@ and Vault ("the Apps"), in the form of the executable files published by the aut
 
 5. No warranty. The Apps are provided "as is", free of charge, without warranty of any
    kind, express or implied, including fitness for a particular purpose. Keep backups of
-   your work, especially when using Vault or any tool that copies, converts or deletes files.
+   your work, especially when using Inlav Backup or any tool that copies, converts or deletes files.
 
 6. Liability. To the extent permitted by applicable law, the author is not liable for any
    damage or loss arising from the use of, or inability to use, the Apps. Nothing in this
@@ -34,8 +34,8 @@ and Vault ("the Apps"), in the form of the executable files published by the aut
    misconduct or gross negligence).
 
 7. Your data. The Apps run on your computer and do not send any data to the author. Some
-   features connect to services only when you set them up yourself: Render Monitor's phone notifications (ntfy) and local
-   web view, and Vault's cloud backups (rclone, with your own accounts). Those services
+   features connect to services only when you set them up yourself: Inlav Monitor's phone notifications (ntfy) and local
+   web view, and Inlav Backup's cloud backups (rclone, with your own accounts). Those services
    have their own terms and privacy policies.
 
 8. Trademarks. Houdini, Unreal Engine, DaVinci Resolve, Claude, Windows and other names

@@ -2,9 +2,9 @@
 
 A suite of small desktop apps for everyday CGI work, built by David Inlines (https://inlav.net) with Claude.
 
-**Muse · Reel · Image Converter · Lasso · Orbit · Play · Render Monitor · Vault**
+**Inlav Board · Inlav Record · Inlav Convert · Inlav Snap · Inlav View · Inlav Player · Inlav Monitor · Inlav Backup**
 
-Downloads are in [Releases](https://github.com/davidinlines/inlav-apps/releases/latest): each app on its own, or all of them in one ZIP.
+Downloads are being updated and will be back soon.
 More info: https://inlav.net/own-apps/
 
 - Windows 10/11, 64-bit. Single-file executables, no installer.
