@@ -2,8 +2,9 @@ Inlav Apps — Freeware licence for personal use
 Copyright (c) 2025-2026 David Martín Guzmán (David Inlines) — https://inlav.net
 All rights reserved, except as granted below.
 
-Applies to: Inlav Board, Inlav Record, Inlav Convert, Inlav Snap, Inlav View, Inlav Player, Inlav Monitor
-and Inlav Backup ("the Apps"), in the form of the executable files published by the author.
+Applies to: Inlav Board, Inlav Record, Inlav Convert, Inlav Screenshot,
+Inlav Pipeline, Inlav View, Inlav Player, Inlav Monitor and Inlav Backup
+("the Apps"), in the form of the executable files published by the author.
 
 1. Free personal use. You may download, install and use the Apps free of charge, for
    personal, non-commercial purposes only (for example your own learning, hobby projects
@@ -17,7 +18,9 @@ and Inlav Backup ("the Apps"), in the form of the executable files published by 
    course or service, or make money from them in any other way.
 
 3. No modification. You may not modify, decompile, disassemble or reverse engineer the
-   Apps, except where the law expressly allows it.
+   Apps, except where the law expressly allows it. Components under the GNU LGPL
+   (in Inlav View and Inlav Monitor) are an exception: you may modify them and replace
+   them, and reverse engineer the Apps as far as needed to debug such modifications.
 
 4. Third-party components. The Apps include third-party software that is licensed to you
    under its own licence (for example FFmpeg under the GNU GPL v3). Those licences are
@@ -34,7 +37,8 @@ and Inlav Backup ("the Apps"), in the form of the executable files published by 
    misconduct or gross negligence).
 
 7. Your data. The Apps run on your computer and do not send any data to the author. Some
-   features connect to services only when you set them up yourself: Inlav Monitor's phone notifications (ntfy) and local
+   features connect to services only when you set them up yourself: Inlav Pipeline's AI features
+   (Anthropic API, with your own key), Inlav Monitor's phone notifications (ntfy) and local
    web view, and Inlav Backup's cloud backups (rclone, with your own accounts). Those services
    have their own terms and privacy policies.
 
